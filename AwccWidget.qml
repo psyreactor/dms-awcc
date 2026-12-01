@@ -7,6 +7,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -202,7 +203,7 @@ PluginComponent {
     horizontalBarPill: Component {
         Row {
             spacing: Theme.spacingXS
-            DankIcon {
+            DIcon {
                 name: "bolt"
                 size: Theme.iconSize - 4
                 color: Theme.primary
@@ -223,7 +224,7 @@ PluginComponent {
             implicitWidth: verticalIcon.implicitWidth
             implicitHeight: verticalIcon.implicitHeight
 
-            DankIcon {
+            DIcon {
                 id: verticalIcon
                 anchors.centerIn: parent
                 name: "bolt"
@@ -305,7 +306,7 @@ PluginComponent {
                 width: parent.width
                 spacing: Theme.spacingXS
 
-                DankIcon {
+                DIcon {
                     name: card.iconName
                     size: 14
                     color: card.accentColor
@@ -393,7 +394,7 @@ PluginComponent {
             anchors.centerIn: parent
             spacing: 2
 
-            DankIcon {
+            DIcon {
                 name: chip.iconName
                 size: 14
                 visible: chip.iconName.length > 0
@@ -413,7 +414,7 @@ PluginComponent {
             }
         }
 
-        DankRipple {
+        DRipple {
             id: chipRipple
             anchors.fill: parent
             cornerRadius: chipBg.r
@@ -446,7 +447,7 @@ PluginComponent {
         width: parent.width
         spacing: Theme.spacingS
 
-        DankIcon {
+        DIcon {
             name: ls.iconName
             size: 18
             color: Theme.surfaceVariantText
@@ -696,7 +697,7 @@ PluginComponent {
                                 anchors.verticalCenter: parent.verticalCenter
                                 color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
 
-                                DankIcon {
+                                DIcon {
                                     name: "bolt"
                                     size: 22
                                     color: Theme.primary
@@ -946,7 +947,7 @@ PluginComponent {
                         anchors.centerIn: parent
                         spacing: Theme.spacingXS
 
-                        DankIcon { name: "info"; size: 16; color: Theme.primary }
+                        DIcon { name: "info"; size: 16; color: Theme.primary }
 
                         StyledText {
                             text: root.toastText
